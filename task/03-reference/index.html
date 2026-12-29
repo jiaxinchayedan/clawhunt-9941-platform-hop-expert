@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>平台跳跃 · Visual Coding 网页游戏 · 专家</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/stage.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="hud" id="hud">
+    <h1 class="hud-title" id="hud-title">平台跳跃 · Visual Coding 网页游戏 · 专家</h1>
+    <span class="hud-item">第 <b id="hud-level">1</b> 关 <span id="hud-level-name">蹬壁登高</span></span>
+    <span class="hud-item">能量核 <b id="hud-cores">0</b>/<span id="hud-cores-total">3</span></span>
+    <span class="hud-item">命 <b id="hud-lives">3</b></span>
+    <span class="hud-item">冲刺 <b id="hud-dash">就绪</b></span>
+    <span class="hud-item">状态 <b id="hud-status">进行中</b></span>
+  </div>
+  <div class="stage" id="stage"></div>
+  <p class="hint">← → 平移 · 空格 起跳（贴墙下滑时再按为蹬墙跳）· Shift 冲刺 · 集齐本关能量核后踩终点门过关</p>
+</main>
+<script src="src/level_data.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 1246" width="608" height="1246" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<rect width="608" height="1246" fill="#0e1719"/>
+<text x="24" y="38" font-size="20" fill="#e6f2ef">平台跳跃 · Visual Coding 网页游戏 · 专家 · 关卡参考图</text>
+<text x="24" y="62" font-size="12" fill="#9db8b4">舞台 1120×560 · 单跳射程 175 px · 单跳高度 102.08 px · 由 tools/build_levels.py 绘制</text>
+<text x="24" y="104" font-size="16" fill="#e6f2ef">第 1 关 · 蹬壁登高</text>
+<text x="24" y="124" font-size="12" fill="#9db8b4">预检：3 块平台、2 对相邻平台，最大间隙 44 px（≤ 175），最大高度差 80 px（≤ 102.08）</text>
+<g transform="translate(24,136) scale(0.5)">
+<rect width="1120" height="560" fill="#12222a" stroke="#2f5d62" stroke-width="2"/>
+<rect x="20" y="500" width="300" height="60" rx="4" fill="#2f5d62"/>
+<rect x="356" y="500" width="300" height="60" rx="4" fill="#2f5d62"/>
+<rect x="700" y="420" width="400" height="140" rx="4" fill="#2f5d62"/>
+<rect x="320" y="150" width="36" height="410" fill="#24474d"/>
+<rect x="321" y="151" width="34" height="408" fill="none" stroke="#2f5d62" stroke-width="2"/>
+<rect x="216" y="60" width="36" height="380" fill="#24474d"/>
+<rect x="217" y="61" width="34" height="378" fill="none" stroke="#2f5d62" stroke-width="2"/>
+<polygon points="160.0,470.0 170.0,480.0 160.0,490.0 150.0,480.0" fill="#7df0c8"/>
+<polygon points="286.0,240.0 296.0,250.0 286.0,260.0 276.0,250.0" fill="#7df0c8"/>
+<polygon points="334.0,128.0 344.0,138.0 334.0,148.0 324.0,138.0" fill="#7df0c8"/>
+<polygon points="500.00,500 506.00,490 512.00,500 512.00,500 518.00,490 524.00,500 524.00,500 530.00,490 536.00,500 536.00,500 542.00,490 548.00,500 548.00,500 554.00,490 560.00,500" fill="#ff5d73"/>
+<rect x="1040" y="372" width="40" height="48" rx="6" fill="none" stroke="#4a5f63" stroke-width="5"/>
+<rect x="1048" y="380" width="24" height="40" rx="3" fill="#4a5f63" fill-opacity="0.3"/>
+<circle cx="74.0" cy="480.0" r="9" fill="none" stroke="#e6f2ef" stroke-width="3"/>
+<text x="74.0" y="448.0" font-size="20" fill="#e6f2ef" text-anchor="middle">起点</text>
+</g>
+<text x="24" y="458" font-size="16" fill="#e6f2ef">第 2 关 · 疾冲越涧</text>
+<text x="24" y="478" font-size="12" fill="#9db8b4">预检：3 块平台、2 对相邻平台，最大间隙 150 px（≤ 175），最大高度差 85 px（≤ 102.08）</text>
+<g transform="translate(24,490) scale(0.5)">
+<rect width="1120" height="560" fill="#12222a" stroke="#2f5d62" stroke-width="2"/>
+<rect x="20" y="500" width="260" height="60" rx="4" fill="#2f5d62"/>
+<rect x="430" y="415" width="240" height="145" rx="4" fill="#2f5d62"/>
+<rect x="820" y="330" width="280" height="230" rx="4" fill="#2f5d62"/>
+<polygon points="160.0,470.0 170.0,480.0 160.0,490.0 150.0,480.0" fill="#7df0c8"/>
+<polygon points="490.0,385.0 500.0,395.0 490.0,405.0 480.0,395.0" fill="#7df0c8"/>
+<polygon points="550.0,210.0 560.0,220.0 550.0,230.0 540.0,220.0" fill="#7df0c8"/>
+<rect x="526" y="405" width="48" height="10" rx="3" fill="#ffb347"/>
+<polygon points="940.00,330 946.00,320 952.00,330 952.00,330 958.00,320 964.00,330 964.00,330 970.00,320 976.00,330 976.00,330 982.00,320 988.00,330 988.00,330 994.00,320 1000.00,330" fill="#ff5d73"/>
+<rect x="1040" y="282" width="40" height="48" rx="6" fill="none" stroke="#4a5f63" stroke-width="5"/>
+<rect x="1048" y="290" width="24" height="40" rx="3" fill="#4a5f63" fill-opacity="0.3"/>
+<circle cx="64.0" cy="480.0" r="9" fill="none" stroke="#e6f2ef" stroke-width="3"/>
+<text x="64.0" y="448.0" font-size="20" fill="#e6f2ef" text-anchor="middle">起点</text>
+</g>
+<text x="24" y="812" font-size="16" fill="#e6f2ef">第 3 关 · 双门回环</text>
+<text x="24" y="832" font-size="12" fill="#9db8b4">预检：3 块平台、2 对相邻平台，最大间隙 40 px（≤ 175），最大高度差 80 px（≤ 102.08）</text>
+<g transform="translate(24,844) scale(0.5)">
+<rect width="1120" height="560" fill="#12222a" stroke="#2f5d62" stroke-width="2"/>
+<rect x="20" y="500" width="400" height="60" rx="4" fill="#2f5d62"/>
+<rect x="460" y="420" width="640" height="140" rx="4" fill="#2f5d62"/>
+<rect x="900" y="340" width="200" height="80" rx="4" fill="#2f5d62"/>
+<rect x="420" y="0" width="40" height="560" fill="#24474d"/>
+<rect x="421" y="1" width="38" height="558" fill="none" stroke="#2f5d62" stroke-width="2"/>
+<polygon points="160.0,470.0 170.0,480.0 160.0,490.0 150.0,480.0" fill="#7df0c8"/>
+<polygon points="990.0,310.0 1000.0,320.0 990.0,330.0 980.0,320.0" fill="#7df0c8"/>
+<polygon points="722.0,200.0 732.0,210.0 722.0,220.0 712.0,210.0" fill="#7df0c8"/>
+<ellipse cx="264.0" cy="480.0" rx="11.0" ry="17.0" fill="none" stroke="#8f7bff" stroke-width="5"/>
+<ellipse cx="264.0" cy="480.0" rx="5.0" ry="11.0" fill="#8f7bff" fill-opacity="0.25"/>
+<ellipse cx="494.0" cy="350.0" rx="11.0" ry="17.0" fill="none" stroke="#4fc3f7" stroke-width="5"/>
+<ellipse cx="494.0" cy="350.0" rx="5.0" ry="11.0" fill="#4fc3f7" fill-opacity="0.25"/>
+<rect x="700" y="410" width="48" height="10" rx="3" fill="#ffb347"/>
+<polygon points="1040.00,340 1046.00,330 1052.00,340 1052.00,340 1058.00,330 1064.00,340 1064.00,340 1070.00,330 1076.00,340 1076.00,340 1082.00,330 1088.00,340 1088.00,340 1094.00,330 1100.00,340" fill="#ff5d73"/>
+<rect x="40" y="452" width="40" height="48" rx="6" fill="none" stroke="#4a5f63" stroke-width="5"/>
+<rect x="48" y="460" width="24" height="40" rx="3" fill="#4a5f63" fill-opacity="0.3"/>
+<circle cx="214.0" cy="480.0" r="9" fill="none" stroke="#e6f2ef" stroke-width="3"/>
+<text x="214.0" y="448.0" font-size="20" fill="#e6f2ef" text-anchor="middle">起点</text>
+</g>
+<rect x="24" y="1163" width="14" height="14" rx="3" fill="#2f5d62"/>
+<text x="44" y="1174" font-size="12" fill="#e6f2ef">平台</text>
+<rect x="78" y="1163" width="14" height="14" rx="3" fill="#24474d"/>
+<text x="98" y="1174" font-size="12" fill="#e6f2ef">墙</text>
+<rect x="119" y="1163" width="14" height="14" rx="3" fill="#ff5d73"/>
+<text x="139" y="1174" font-size="12" fill="#e6f2ef">尖刺</text>
+<rect x="173" y="1163" width="14" height="14" rx="3" fill="#ffb347"/>
+<text x="193" y="1174" font-size="12" fill="#e6f2ef">弹簧板</text>
+<rect x="240" y="1163" width="14" height="14" rx="3" fill="#8f7bff"/>
+<text x="260" y="1174" font-size="12" fill="#e6f2ef">传送门 A</text>
+<rect x="333" y="1163" width="14" height="14" rx="3" fill="#4fc3f7"/>
+<text x="353" y="1174" font-size="12" fill="#e6f2ef">传送门 B</text>
+<rect x="426" y="1163" width="14" height="14" rx="3" fill="#7df0c8"/>
+<text x="446" y="1174" font-size="12" fill="#e6f2ef">能量核</text>
+<rect x="493" y="1163" width="14" height="14" rx="3" fill="#4a5f63"/>
+<text x="513" y="1174" font-size="12" fill="#e6f2ef">终点门（未开启）</text>
+<text x="24" y="1198" font-size="12" fill="#9db8b4">圆圈为出生点；坐标单位为舞台像素，y 轴向下；配色与成品 stage.css 一致。</text>
+</svg>

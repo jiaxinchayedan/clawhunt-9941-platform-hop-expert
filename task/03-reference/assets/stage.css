@@ -1,0 +1,165 @@
+/* 平台跳跃 · Visual Coding 网页游戏 · 专家 —— 舞台样式（自写，无外链、无位图） */
+:root {
+  --bg: #0e1719;
+  --panel: #16262a;
+  --stage: #12222a;
+  --plat: #2f5d62;
+  --plat-top: #3b7379;
+  --wall: #24474d;
+  --wall-edge: #1e3d42;
+  --player: #ff8a5b;
+  --core: #7df0c8;
+  --spike: #ff5d73;
+  --spring: #ffb347;
+  --portal-a: #8f7bff;
+  --portal-b: #4fc3f7;
+  --gate-closed: #4a5f63;
+  --gate-open: #7df0c8;
+  --text: #e6f2ef;
+  --muted: #9db8b4;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.wrap {
+  width: 1120px;
+  margin: 0 auto;
+  padding: 12px 0 12px;
+}
+
+/* ---- 状态栏 ---- */
+.hud {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 14px;
+  background: var(--panel);
+  border-radius: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.hud-title {
+  margin: 0 auto 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.hud-item { color: var(--muted); }
+.hud-item b { color: var(--text); font-weight: 600; }
+.hud-item span { color: var(--text); }
+
+/* ---- 舞台 ---- */
+.stage {
+  position: relative;
+  width: 1120px;
+  height: 560px;
+  margin-top: 10px;
+  background: var(--stage);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.stage > div { position: absolute; }
+
+.plat {
+  background: var(--plat);
+  border-radius: 4px;
+  box-shadow: inset 0 3px 0 var(--plat-top);
+}
+
+.wall {
+  background: var(--wall);
+  box-shadow: inset 0 0 0 2px var(--wall-edge);
+}
+
+.spike-tooth {
+  position: absolute;
+  bottom: 0;
+  background: var(--spike);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.spring {
+  background: var(--spring);
+  border-radius: 3px 3px 0 0;
+}
+
+.spring::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  top: 3px;
+  height: 2px;
+  background: var(--stage);
+}
+
+.portal {
+  border-radius: 50%;
+  border: 3px solid var(--portal-a);
+  background: radial-gradient(circle, var(--portal-a) 0%, transparent 70%);
+}
+
+.portal.portal-b {
+  border-color: var(--portal-b);
+  background: radial-gradient(circle, var(--portal-b) 0%, transparent 70%);
+}
+
+.core {
+  border-radius: 50%;
+  background: var(--core);
+  box-shadow: inset 0 0 0 3px var(--stage);
+}
+
+.core.taken { visibility: hidden; }
+
+.gate {
+  background: var(--gate-closed);
+  border: 3px solid var(--gate-closed);
+  border-radius: 6px 6px 2px 2px;
+}
+
+.gate.open {
+  background: var(--gate-open);
+  border-color: var(--gate-open);
+}
+
+.player {
+  background: var(--player);
+  border-radius: 6px;
+}
+
+.player::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--stage);
+}
+
+.player.face-right::after { right: 5px; }
+.player.face-left::after { left: 5px; }
+
+.hint {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}

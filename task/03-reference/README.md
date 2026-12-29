@@ -43,7 +43,7 @@ v² ÷ 2g ≈ 102.08 px），预检不过以非零码退出，并重画 `task/02
     python 04-rubric/check.py         （在 task/ 目录下）
     python task/04-rubric/check.py    （在仓库根目录下）
 
-判定脚本用 file:// 与静态站点各打开一次，发真实 keydown / keyup，决策读
+判定脚本用 file:// 打开两页（主流程页与掉命／判负页）、静态站点打开一页，发真实 keydown / keyup，决策读
 `window.__LEAP_STATE__`；实时只断言能量核计数、胜负与关卡状态，逐帧位移断言走
 `window.__LEAP_STEP__(n)` 步进接口。缺 Playwright 时脚本以退出码 2 结束并写明原因。
 
